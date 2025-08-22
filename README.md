@@ -1,4 +1,5 @@
 # Imagen3-MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/hamflx/imagen3-mcp)](https://archestra.ai/mcp-catalog/hamflx__imagen3-mcp)
 
 [English Version](#imagen3-mcp-english)
 
