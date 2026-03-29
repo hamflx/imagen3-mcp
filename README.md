@@ -76,6 +76,10 @@ A high-tech apple
 
 - Valid [Google Gemini API key](https://aistudio.google.com/apikey)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/hamflx-imagen3-mcp).
+
 ## Installation Steps—Cherry Studio
 
 1. Download the latest executable from [GitHub Releases](https://github.com/hamflx/imagen3-mcp/releases)
